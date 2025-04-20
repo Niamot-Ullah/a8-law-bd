@@ -1,0 +1,160 @@
+[
+    {
+        "id": 1,
+        "name": "Sarah Johnson",
+        "image": "https://example.com/images/sarah_johnson.jpg",
+        "speciality": "Family Law",
+        "experience": 10,
+        "license_number": "FL-456789",
+        "fee": 150,
+        "day": [
+            "Monday",
+            "Wednesday",
+            "Friday"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "James Carter",
+        "image": "https://example.com/images/james_carter.jpg",
+        "speciality": "Criminal Defense",
+        "experience": 12,
+        "license_number": "CD-982341",
+        "fee": 200,
+        "day": [
+            "Tuesday",
+            "Thursday"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Emily Thompson",
+        "image": "https://example.com/images/emily_thompson.jpg",
+        "speciality": "Corporate Law",
+        "experience": 8,
+        "license_number": "CL-753192",
+        "fee": 250,
+        "day": [
+            "Monday",
+            "Tuesday",
+            "Friday"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Michael Lee",
+        "image": "https://example.com/images/michael_lee.jpg",
+        "speciality": "Immigration Law",
+        "experience": 6,
+        "license_number": "IL-634512",
+        "fee": 180,
+        "day": [
+            "Wednesday",
+            "Friday"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Rachel Kim",
+        "image": "https://example.com/images/rachel_kim.jpg",
+        "speciality": "Intellectual Property",
+        "experience": 9,
+        "license_number": "IP-829376",
+        "fee": 220,
+        "day": [
+            "Tuesday",
+            "Thursday"
+        ]
+    },
+    {
+        "id": 6,
+        "name": "David Martinez",
+        "image": "https://example.com/images/david_martinez.jpg",
+        "speciality": "Bankruptcy Law",
+        "experience": 11,
+        "license_number": "BL-192837",
+        "fee": 175,
+        "day": [
+            "Monday",
+            "Wednesday"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Olivia Brown",
+        "image": "https://example.com/images/olivia_brown.jpg",
+        "speciality": "Employment Law",
+        "experience": 7,
+        "license_number": "EL-284756",
+        "fee": 160,
+        "day": [
+            "Monday",
+            "Thursday"
+        ]
+    },
+    {
+        "id": 8,
+        "name": "William Harris",
+        "image": "https://example.com/images/william_harris.jpg",
+        "speciality": "Real Estate Law",
+        "experience": 13,
+        "license_number": "RE-374829",
+        "fee": 210,
+        "day": [
+            "Tuesday",
+            "Friday"
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Sophia Davis",
+        "image": "https://example.com/images/sophia_davis.jpg",
+        "speciality": "Environmental Law",
+        "experience": 5,
+        "license_number": "EN-847263",
+        "fee": 170,
+        "day": [
+            "Wednesday",
+            "Thursday"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Daniel White",
+        "image": "https://example.com/images/daniel_white.jpg",
+        "speciality": "Tax Law",
+        "experience": 14,
+        "license_number": "TX-938472",
+        "fee": 240,
+        "day": [
+            "Monday",
+            "Tuesday"
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Chloe Wilson",
+        "image": "https://example.com/images/chloe_wilson.jpg",
+        "speciality": "Civil Rights Law",
+        "experience": 6,
+        "license_number": "CR-572819",
+        "fee": 190,
+        "day": [
+            "Thursday",
+            "Friday"
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Ethan Clark",
+        "image": "https://example.com/images/ethan_clark.jpg",
+        "speciality": "Healthcare Law",
+        "experience": 10,
+        "license_number": "HC-684219",
+        "fee": 230,
+        "day": [
+            "Wednesday",
+            "Saturday"
+        ]
+    }
+]

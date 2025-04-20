@@ -1,0 +1,36 @@
+import { createBrowserRouter } from "react-router";
+import MainLayout from "../Layouts/MainLayout";
+import ErrorPage from "../Pages/ErrorPage";
+import Home from "../Pages/Home";
+import Blogs from "../Pages/Blogs";
+import Bookings from "../Pages/Bookings";
+import LawyerDetails from "../Pages/LawyerDetails";
+
+export const router =createBrowserRouter([
+  {
+    path:'/',
+    element:<MainLayout></MainLayout>,
+    errorElement:<ErrorPage></ErrorPage>,
+    children:[
+        {
+            path:'/',
+            element:<Home></Home>,
+            loader:()=>fetch('lawyer.json'),
+            hydrateFallbackElement:<p>Loading, Please Wait ...</p>
+        },
+        {
+            path:'/blogs',
+            element:<Blogs></Blogs>
+        },
+        {
+            path:'/bookings',
+            element:<Bookings></Bookings>
+        },
+        {
+            path:'/lawyer-details',
+            element:<LawyerDetails></LawyerDetails>
+        }
+    ]
+    
+  }
+])
