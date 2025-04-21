@@ -1,16 +1,21 @@
 import React from 'react';
 import { BiMessageAltError } from 'react-icons/bi';
-import { MdErrorOutline } from 'react-icons/md';
-import { useLoaderData, useParams } from 'react-router';
+
+import { Link, useLoaderData, useParams } from 'react-router';
+import { addBooking } from './../Utils/index';
+
 
 const LawyerDetails = () => {
     const data = useLoaderData()
     const {id} = useParams()
     const singleLawyer = data.find(lawyer => lawyer.id === parseInt(id))
     const {name,image,speciality,license_number,experience,fee,day} = singleLawyer
-console.log(day);
-    // console.log(singleLawyer);
-    // console.log(data);
+// console.log(day);
+
+
+const handleBookings = () =>{
+    addBooking(singleLawyer)
+}
 
     return (
         <div className="py-12 w-11/12 md:11/12 lg:w-10/12 mx-auto my-10 space-y-5">
@@ -62,12 +67,14 @@ console.log(day);
             <div className='text-center border-[2px] border-gray-200  p-5 rounded-2xl '>
                 <h1 className='text-3xl pb-5 border-b-1 border-gray-200'>Book an Appointment</h1>
                 <div className='flex justify-between border-b-1 border-gray-200 py-5'>
-                    <p>Availability</p>
+                    <p className='font-bold'>Availability</p>
                     <p className="text-green-700 bg-green-100 py-1 px-2 rounded-2xl ">Lawyer  Available Today</p>
                 </div>
                 <div className='pt-10'>
                 <div className='bg-amber-50 text-amber-500 rounded-2xl flex p-2 px-4 '><BiMessageAltError size={25} /><p>Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</p></div>
-                <button className='bg-green-600 text-white my-4 p-2 px-3 rounded-3xl md:w-[400px] lg:w-[900px]'>Book Appointment Now</button>
+                <Link to='/bookings' >
+                <button onClick={handleBookings} className='bg-green-600 text-white my-4 p-2 px-3 rounded-3xl md:w-[400px] lg:w-[900px] font-bold cursor-pointer'>Book Appointment Now</button>
+                </Link>
                 </div>
                 
             </div>
@@ -76,3 +83,4 @@ console.log(day);
 };
 
 export default LawyerDetails;
+
