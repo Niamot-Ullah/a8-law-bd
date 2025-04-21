@@ -2,7 +2,7 @@
     {
         "id": 1,
         "name": "Sarah Johnson",
-        "image": "https://example.com/images/sarah_johnson.jpg",
+        "image": "https://i.ibb.co.com/BKV9cWj3/black-female-lawyer-courthouse-151845466.webp",
         "speciality": "Family Law",
         "experience": 10,
         "license_number": "FL-456789",
@@ -16,7 +16,7 @@
     {
         "id": 2,
         "name": "James Carter",
-        "image": "https://example.com/images/james_carter.jpg",
+        "image": "https://i.ibb.co.com/bM2JgV9F/360-F-295967926-T2n-Unmh-Qc00dwwp3-Ksv-JSPHMP2xhekry.jpg",
         "speciality": "Criminal Defense",
         "experience": 12,
         "license_number": "CD-982341",
@@ -29,7 +29,7 @@
     {
         "id": 3,
         "name": "Emily Thompson",
-        "image": "https://example.com/images/emily_thompson.jpg",
+        "image": "https://i.ibb.co.com/pj4wvTT6/istockphoto-1587604256-612x612.jpg",
         "speciality": "Corporate Law",
         "experience": 8,
         "license_number": "CL-753192",
@@ -43,7 +43,7 @@
     {
         "id": 4,
         "name": "Michael Lee",
-        "image": "https://example.com/images/michael_lee.jpg",
+        "image": "https://i.ibb.co.com/5hQwhtm0/pngtree-lawyer-man-portrait-cut-out-png-image-10578315.png",
         "speciality": "Immigration Law",
         "experience": 6,
         "license_number": "IL-634512",
@@ -56,7 +56,7 @@
     {
         "id": 5,
         "name": "Rachel Kim",
-        "image": "https://example.com/images/rachel_kim.jpg",
+        "image": "https://i.ibb.co.com/tTqLFd4n/portrait-happy-male-lawyer-front-book-shelf-56896420.webp",
         "speciality": "Intellectual Property",
         "experience": 9,
         "license_number": "IP-829376",
@@ -69,7 +69,7 @@
     {
         "id": 6,
         "name": "David Martinez",
-        "image": "https://example.com/images/david_martinez.jpg",
+        "image": "https://i.ibb.co.com/xSSHSB6S/images.jpg",
         "speciality": "Bankruptcy Law",
         "experience": 11,
         "license_number": "BL-192837",
@@ -82,7 +82,7 @@
     {
         "id": 7,
         "name": "Olivia Brown",
-        "image": "https://example.com/images/olivia_brown.jpg",
+        "image": "https://i.ibb.co.com/jv9VST6J/360-F-157631844-SCM8u-Fh-Zf1zma-Ms-UTo-Q4nfs0yl-KTKStd.jpg",
         "speciality": "Employment Law",
         "experience": 7,
         "license_number": "EL-284756",
@@ -95,7 +95,7 @@
     {
         "id": 8,
         "name": "William Harris",
-        "image": "https://example.com/images/william_harris.jpg",
+        "image": "https://i.ibb.co.com/spqYwMfZ/gettyimages-1396456823-612x612.jpg",
         "speciality": "Real Estate Law",
         "experience": 13,
         "license_number": "RE-374829",
@@ -108,7 +108,7 @@
     {
         "id": 9,
         "name": "Sophia Davis",
-        "image": "https://example.com/images/sophia_davis.jpg",
+        "image": "https://i.ibb.co.com/cKmqdbqw/im-ready-for-this-day-a-young-female-lawyer-preparing-for-court-in-the-city-2-K72-J9-G.jpg",
         "speciality": "Environmental Law",
         "experience": 5,
         "license_number": "EN-847263",
@@ -121,7 +121,7 @@
     {
         "id": 10,
         "name": "Daniel White",
-        "image": "https://example.com/images/daniel_white.jpg",
+        "image": "https://i.ibb.co.com/ZRvLBnNj/istockphoto-171096019-612x612.jpg",
         "speciality": "Tax Law",
         "experience": 14,
         "license_number": "TX-938472",
@@ -134,7 +134,7 @@
     {
         "id": 11,
         "name": "Chloe Wilson",
-        "image": "https://example.com/images/chloe_wilson.jpg",
+        "image": "https://i.ibb.co.com/Q3by53LH/download.jpg",
         "speciality": "Civil Rights Law",
         "experience": 6,
         "license_number": "CR-572819",
@@ -147,7 +147,7 @@
     {
         "id": 12,
         "name": "Ethan Clark",
-        "image": "https://example.com/images/ethan_clark.jpg",
+        "image": "https://i.ibb.co.com/twwBXQBR/360-F-69906272-95xq-HEp-Dg-ZTq2-MUBHKMUt-O4v-B3uy-Ix-HI.jpg",
         "speciality": "Healthcare Law",
         "experience": 10,
         "license_number": "HC-684219",
