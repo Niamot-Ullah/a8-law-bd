@@ -20,7 +20,8 @@ export const router =createBrowserRouter([
         },
         {
             path:'/blogs',
-            element:<Blogs></Blogs>
+            element:<Blogs></Blogs>,
+            loader:()=>fetch('../blogs.json')
         },
         {
             path:'/bookings',
