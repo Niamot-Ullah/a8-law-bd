@@ -1,14 +1,15 @@
 import React from 'react';
 import { SlCalender } from 'react-icons/sl';
 import { useLoaderData } from 'react-router';
+import Navbar from '../Components/Navbar';
 
 const Blogs = () => {
     const blogsData = useLoaderData()
     console.log(blogsData);
     return (
-        <div className="py-12 w-11/12 md:11/12 lg:w-10/12 mx-auto my-10 space-y-5">
-
-            <div className='text-center mb-14'>
+        <div >
+            
+            <div className='text-center my-14'>
                 <h1 className='text-4xl font-semibold pb-2'>Blogs</h1>
                 <p>Let's explore some basic concept that will make you a good developer</p>
             </div>
