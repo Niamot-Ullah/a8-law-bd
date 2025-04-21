@@ -1,7 +1,8 @@
 import React from "react";
+import { Link } from "react-router";
 
 const LawyerCard = ({lawyer}) => {
-    const {name,image,speciality,license_number,experience} = lawyer
+    const {name,image,speciality,license_number,experience,id} = lawyer
   return (
     <div className="card card-side bg-base-100 shadow-sm">
 
@@ -19,10 +20,10 @@ const LawyerCard = ({lawyer}) => {
         </div>
         <h2 className="card-title font-bold ">{name}</h2>
         <p className="text-gray-500 ">{speciality}</p>
-        <p>License No : {license_number}</p>
+        <p className="text-[12px] font-semibold">License No : {license_number}</p>
 
         <div className="card-actions justify-end">
-          <button className="btn btn-primary">View Details</button>
+          <Link to={`/lawyer-details/${id}`} className="btn btn-primary" >View Details</Link>
         </div>
       </div>
     </div>

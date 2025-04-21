@@ -15,7 +15,7 @@ export const router =createBrowserRouter([
         {
             path:'/',
             element:<Home></Home>,
-            loader:()=>fetch('lawyer.json'),
+            loader:()=>fetch('../lawyer.json'),
             hydrateFallbackElement:<p>Loading, Please Wait ...</p>
         },
         {
@@ -27,8 +27,9 @@ export const router =createBrowserRouter([
             element:<Bookings></Bookings>
         },
         {
-            path:'/lawyer-details',
-            element:<LawyerDetails></LawyerDetails>
+            path:'/lawyer-details/:id',
+            element:<LawyerDetails></LawyerDetails>,
+            loader:()=>fetch('../lawyer.json')
         }
     ]
     
