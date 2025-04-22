@@ -19,10 +19,12 @@ const getPath = (x, y, width, height) => {
 const Rechart = ({display}) => {
     console.log(display);
     return (
-        <BarChart
-        width={500}
+      <div className='mb-20 justify-self-center '>
+
+<BarChart
+        width={900}
         height={300}
-        data={display.fee}
+        data={display}
         margin={{
           top: 20,
           right: 30,
@@ -32,13 +34,15 @@ const Rechart = ({display}) => {
       >
         <CartesianGrid strokeDasharray="3 3" />
         <XAxis dataKey="name" />
-        <YAxis />
-        <Bar dataKey="uv" fill="#8884d8" shape={<TriangleBar />} label={{ position: 'top' }}>
+        <YAxis dataKey='fee' />
+        <Bar dataKey="fee" fill="#8884d8" shape={<TriangleBar />} label={{ position: 'top' }}>
           {display.map((entry, index) => (
             <Cell key={`cell-${index}`} fill={colors[index % 20]} />
           ))}
         </Bar>
       </BarChart>
+      </div>
+      
     );
 };
 

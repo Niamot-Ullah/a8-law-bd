@@ -9,17 +9,29 @@ import ErrorPage from './ErrorPage';
 const LawyerDetails = () => {
     const data = useLoaderData()
     const {id} = useParams()
+
+
+console.log(typeof parseInt(id));
+
     const singleLawyer = data.find(lawyer => lawyer.id === parseInt(id))
+
+
+
+
+
+    
     const {name,image,speciality,license_number,experience,fee,day} = singleLawyer
         // console.log(typeof singleLawyer.id);
         
-
-        
-
+     
 
 const handleBookings = () =>{
     addBooking(singleLawyer)
 }
+
+
+
+
     return (
         <div className="py-12 w-11/12 md:11/12 lg:w-10/12 mx-auto my-10 space-y-5">
 

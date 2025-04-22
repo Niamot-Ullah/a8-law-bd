@@ -6,6 +6,7 @@ import Blogs from "../Pages/Blogs";
 import Bookings from "../Pages/Bookings";
 import LawyerDetails from "../Pages/LawyerDetails";
 import Spinner from "../Pages/Spinner";
+import DetailsErrorPage from "../Pages/DetailsErrorPage";
 
 export const router =createBrowserRouter([
   {
@@ -35,7 +36,7 @@ export const router =createBrowserRouter([
             element:<LawyerDetails></LawyerDetails>,
             loader:()=>fetch('../lawyer.json'),
             hydrateFallbackElement:<Spinner></Spinner>,
-            errorElement:<ErrorPage></ErrorPage>
+            errorElement:<DetailsErrorPage></DetailsErrorPage>
             
         }
     ]
