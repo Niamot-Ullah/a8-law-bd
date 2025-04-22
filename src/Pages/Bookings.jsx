@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { getBookings, removeBooking } from '../Utils';
 import { Link } from 'react-router';
 import EmptyState from '../ui/EmptyState';
+import Rechart from '../Components/rechart';
 
 const Bookings = () => {
     const [display,setDisplay] = useState([])
@@ -18,7 +19,14 @@ const Bookings = () => {
     if(display.length<1) return <EmptyState></EmptyState>
     return (
         <div className="py-12 w-11/12 md:11/12 lg:w-10/12 mx-auto my-10">
-            
+        
+            <Rechart display={display}>
+
+
+            </Rechart>
+
+
+
 
         <div className='text-center'>
             <h1 className='text-4xl pb-3'>My Today Appointments</h1>

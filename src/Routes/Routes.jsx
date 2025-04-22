@@ -5,6 +5,7 @@ import Home from "../Pages/Home";
 import Blogs from "../Pages/Blogs";
 import Bookings from "../Pages/Bookings";
 import LawyerDetails from "../Pages/LawyerDetails";
+import Spinner from "../Pages/Spinner";
 
 export const router =createBrowserRouter([
   {
@@ -16,21 +17,26 @@ export const router =createBrowserRouter([
             path:'/',
             element:<Home></Home>,
             loader:()=>fetch('../lawyer.json'),
-            hydrateFallbackElement:<p>Loading, Please Wait ...</p>
+            hydrateFallbackElement:<Spinner></Spinner>
         },
         {
             path:'/blogs',
             element:<Blogs></Blogs>,
-            loader:()=>fetch('../blogs.json')
+            loader:()=>fetch('../blogs.json'),
+            hydrateFallbackElement:<Spinner></Spinner>
         },
         {
             path:'/bookings',
-            element:<Bookings></Bookings>
+            element:<Bookings></Bookings>,
+            hydrateFallbackElement:<Spinner></Spinner>
         },
         {
             path:'/lawyer-details/:id',
             element:<LawyerDetails></LawyerDetails>,
-            loader:()=>fetch('../lawyer.json')
+            loader:()=>fetch('../lawyer.json'),
+            hydrateFallbackElement:<Spinner></Spinner>,
+            errorElement:<ErrorPage></ErrorPage>
+            
         }
     ]
     

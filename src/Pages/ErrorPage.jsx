@@ -1,11 +1,12 @@
 import React from 'react';
 import errorImg from '../C002-assets/error-img.jpg'
 import { Link } from 'react-router';
+import Navbar from '../Components/Navbar';
 
 const ErrorPage = () => {
     return (
         <div>
-
+            <Navbar></Navbar>
            <div className='text-center grid justify-center '>
             <img src={errorImg} alt='errorImg'></img>
             <h1 className='text-4xl text-red-500 font-bold'>404 - Page Not Found</h1>

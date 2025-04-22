@@ -17,7 +17,7 @@ const ServiceContainer = () => {
             
                 <div className='bg-gray-200 rounded-lg py-4 pl-6 space-y-2 '>
                     <img src={img1}></img>
-                    <h1 className='text-3xl font-bold '><CountUp end={199} duration={5}></CountUp>+</h1>
+                    <h1 className='text-3xl font-bold '><CountUp end={199} duration={10}></CountUp>+</h1>
                     <p className='text-[12px]'>Total Lawyer</p>
                 </div>
 
@@ -35,7 +35,7 @@ const ServiceContainer = () => {
 
                 <div className='bg-gray-200 rounded-lg py-4 pl-6 space-y-2 '>
                     <img src={img4}></img>
-                    <h1 className='text-3xl font-bold '><CountUp end={300} duration={7}></CountUp>+</h1>
+                    <h1 className='text-3xl font-bold '><CountUp end={300} duration={10}></CountUp>+</h1>
                     <p className='text-[12px]'>Total Stuffs</p>
                 </div>
 
