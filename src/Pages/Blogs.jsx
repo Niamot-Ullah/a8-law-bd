@@ -7,7 +7,7 @@ const Blogs = () => {
     const blogsData = useLoaderData()
     console.log(blogsData);
     return (
-        <div >
+        <div className="py-12 w-11/12 md:11/12 lg:w-10/12 mx-auto my-10">
             
             <div className='text-center my-14'>
                 <h1 className='text-4xl font-semibold pb-2'>Blogs</h1>
