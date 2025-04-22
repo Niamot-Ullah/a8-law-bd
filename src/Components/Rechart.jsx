@@ -1,5 +1,5 @@
 import React from 'react';
-import { BarChart, Bar, Cell, XAxis, YAxis, CartesianGrid } from 'recharts';
+import { BarChart, Bar, Cell, XAxis, YAxis, CartesianGrid, ResponsiveContainer } from 'recharts';
 
 const colors = ['#0088FE', '#00C49F', '#FFBB28', '#FF8042', 'red', 'pink'];
 
@@ -17,10 +17,10 @@ const getPath = (x, y, width, height) => {
   }
 
 const Rechart = ({display}) => {
-    console.log(display);
     return (
-      <div className='mb-20 justify-self-center '>
 
+      <ResponsiveContainer >
+      <div className='mb-20 justify-self-center '>
 <BarChart
         width={900}
         height={300}
@@ -42,6 +42,10 @@ const Rechart = ({display}) => {
         </Bar>
       </BarChart>
       </div>
+      </ResponsiveContainer>
+
+
+
       
     );
 };
